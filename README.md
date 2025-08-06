@@ -1,70 +1,54 @@
-# Smart Assistant 
+# Chatbot
 
-A responsive web-based interface designed to simulate conversational interaction with an AI assistant in Arabic. Built using HTML, CSS, and JavaScript, this project offers both text and voice input capabilities, styled with a pastel theme for visual comfort and clarity.
+This project is a real-time conversational chatbot with a web interface to interact with users using Cohere for responses and ElevenLabs for high-quality text-to-speech voices.
 
-## Overview
+<img width="1659" height="1303" alt="image" src="https://github.com/user-attachments/assets/9ab34162-3b3e-4084-a75f-1670008f4864" />
 
-This project presents an interactive chatbot interface tailored for Arabic-speaking users. The assistant responds to user input through a clean and intuitive layout, supporting both typed and spoken messages. The system demonstrates principles of user-centered design, real-time feedback, and frontend interactivity.
+## Key Features
 
-The interface was developed as part of an academic training program and is structured to support future enhancements such as backend integration and multilingual support.
+- Real-time speech-to-text conversion
+- Natural language processing for understanding user queries
+- Audio response generation
+- WebSocket-based real-time communication
 
-## Features
+## How it works
 
-- RTL layout for Arabic language compatibility  
-- Real-time voice and text input  
-- Animated speech indicator during voice capture  
-- Status display (Ready, Listening, Processing)  
-- Responsive design for desktop and mobile  
-- Pastel-themed UI for comfortable viewing  
-- Footer attribution and customizable branding
+This chatbot application provides an interactive voice-enabled chat interface with the following components:
 
-## Technologies Used
+1. **Frontend Interface**:
+   - A modern, responsive web interface built with HTML, CSS, and JavaScript
+   - Real-time text display and message history
+   - Voice input with visual feedback
 
-- **HTML5** for semantic structure  
-- **CSS3** for layout and pastel styling  
-- **JavaScript** for dynamic interaction  
-- **Bootstrap Icons** for visual elements  
-- **Google Fonts (Cairo)** for Arabic typography
+2. **Backend Services**:
+   - `Chatbot.py`: Handles chat logic, processes user input, and generates responses
+   - `RealtimeSTT_Server.py`: Processes audio streams and converts speech to text in real-time
 
-## Workflow Summary
+## Requirements
 
-1. User opens the interface in a browser  
-2. Inputs a message via text or microphone  
-3. Assistant displays a response in the chat area  
-4. Real-time speech is shown during voice input  
-5. Status indicators reflect system activity  
-6. Footer displays project attribution
+Before setting up the project, ensure you have the following:
 
-## Challenges Faced
+- **Python (3.9 - 3.12)**
+- **API Keys**:
+  - ElevenLabs API key (for text-to-speech functionality)
+  - Cohere API key (for the `command-r7b-arabic-02-2025` model used for Arabic language processing)
+- **Dependencies**:
+  - All required Python packages are listed in `requirements.txt`
 
-- **RTL alignment and spacing**  
-  *Solution:* Manual adjustments to flexbox and padding to ensure proper flow.
 
-- **Color contrast and readability**  
-  *Solution:* Switched to a pastel palette with improved contrast and accessibility.
+## Setup
+1- Clone the repository.
 
-- **Voice input handling across browsers**  
-  *Solution:* Implemented fallback logic and tested compatibility with major browsers.
+2- install the required libraries: `pip install -r requirements.txt`.
 
-- **Maintaining responsiveness on small screens**  
-  *Solution:* Used media queries and flexible containers to adapt layout.
+3- Insert the Cohere and ElevenLabs API keys in `Chatbot.py`. (I added a demo API keys for testing)
 
-## Future Enhancements
+4- Run the real-time speech-to-text server: `python RealtimeSTT_Server.py`.
+  
+5- Run the chatbot frontend: `python Chatbot.py`.
 
-- Add multilingual support (Arabic/English toggle)  
-- Integrate AI backend for dynamic responses  
-- Store chat history locally or in a database  
-- Add SVG-based animation for assistant avatar  
-- Implement user login and personalized assistant settings  
-- Extend voice input to support continuous conversation
+6- Navigate to `http://127.0.0.1:5000` to use the chatbot.
 
-## Applications
+## Showcase
 
-- Educational tools for Arabic language learners  
-- Customer service chatbot for Arabic-speaking users  
-- Voice-enabled assistants for web platforms  
-- Prototypes for AI-human interaction in Arabic UX design
-
----
-
-⭐ **Created by Alyaa**
+https://github.com/user-attachments/assets/dcbd466c-79c9-4209-8db7-b0704ef6f665
